@@ -1,0 +1,5 @@
+{
+  "name": "MediCore - Clinical Decision Support",
+  "description": "A multi-tenant, AI-powered hospital management and clinical decision support system featuring role-based access, patient workflow management, and Gemini-powered diagnostic assistance.",
+  "requestFramePermissions": []
+}
